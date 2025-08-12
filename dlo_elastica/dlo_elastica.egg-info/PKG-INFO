@@ -1,0 +1,9 @@
+Metadata-Version: 2.1
+Name: dlo_elastica
+Version: 1.0
+Requires-Dist: matplotlib
+Requires-Dist: wandb
+Requires-Dist: tqdm
+Requires-Dist: shutils
+Requires-Dist: numpy
+Requires-Dist: scipy

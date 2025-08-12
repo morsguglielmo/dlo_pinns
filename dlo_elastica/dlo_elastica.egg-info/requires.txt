@@ -1,0 +1,6 @@
+matplotlib
+wandb
+tqdm
+shutils
+numpy
+scipy
