@@ -4,9 +4,11 @@ See: https://amslaurea.unibo.it/id/eprint/35687/
 
 ## Physics-Informed Neural Networks (PINNs)
 PINNs directly embed prior physics knowledge into the training.
+<img width="1333" height="320" alt="pinn" src="https://github.com/user-attachments/assets/c22b0e8d-0992-4f52-ab4b-68a811f93212" />
 
 ## Deformable Linear Objects (DLOs)
 DLOs, such as electric wires, can be modeled through the Cosserat Rod theory, assuming static conditions.
+<img width="520" height="322" alt="cosserat" src="https://github.com/user-attachments/assets/ca68323e-0938-4c52-9c12-103b0c640f07" />
 
 
 # 📦 Installation
