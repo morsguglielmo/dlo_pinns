@@ -1,6 +1,12 @@
 # DLO PINNS
-Implementation of Physics-Informed Neural Networks (PINNS) for the modeling of DLOs.
+Implementation of Physics-Informed Neural Networks for the modeling of Deformable Linear Objects.
 See: https://amslaurea.unibo.it/id/eprint/35687/
+
+## Physics-Informed Neural Networks (PINNs)
+PINNs directly embed prior physics knowledge into the training.
+
+## Deformable Linear Objects (DLOs)
+DLOs, such as electric wires, can be modeled through the Cosserat Rod theory, assuming static conditions.
 
 
 # 📦 Installation
